@@ -1,0 +1,110 @@
+[
+  {
+    "slug": "brotherhood-plumbing-new-orleans",
+    "name": "Brotherhood Plumbing",
+    "city": "New Orleans",
+    "state": "LA",
+    "address": "3185 Balis Dr APT 117, Baton Rouge, LA 70808",
+    "lat": 29.9561422,
+    "lng": -90.0733934,
+    "phone": "(225) 230-6200",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 5.0,
+    "review_count": 86,
+    "description": "",
+    "certifications": [],
+    "services": [
+      "Septic inspection",
+      "Emergency plumbing"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-25 10:43:57",
+    "sentiment": {
+      "label": "positive",
+      "score": 1.0,
+      "keywords": [
+        "Septic inspection",
+        "Emergency plumbing"
+      ],
+      "highlights": [
+        {
+          "text": "Top Rated",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Emergency inspection",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Reliable",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": ""
+    }
+  },
+  {
+    "slug": "k-jon-sewer-septic-service-new-orleans",
+    "name": "K-JON Sewer & Septic Service",
+    "city": "New Orleans",
+    "state": "LA",
+    "address": "",
+    "lat": 29.9561422,
+    "lng": -90.0733934,
+    "phone": "(337) 433-5037",
+    "website": "https://www.kjonsewerandseptic.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "",
+    "certifications": [],
+    "services": [
+      "Septic services",
+      "Inspections",
+      "Pumping",
+      "Drain cleaning"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-25 10:43:57",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.75,
+      "keywords": [
+        "Septic services",
+        "Inspections",
+        "Pumping",
+        "Drain cleaning"
+      ],
+      "highlights": [
+        {
+          "text": "Trusted experts",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Full service",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Family-owned since 1974",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": ""
+    }
+  }
+]

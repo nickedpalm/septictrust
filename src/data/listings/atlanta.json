@@ -1,0 +1,197 @@
+[
+  {
+    "slug": "able-septic-tank-service-atlanta",
+    "name": "Able Septic Tank Service",
+    "city": "Atlanta",
+    "state": "GA",
+    "address": "",
+    "lat": 33.7544657,
+    "lng": -84.3898151,
+    "phone": "770-577-5338",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Certified septic tank services statewide in Georgia.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-25 10:41:36",
+    "sentiment": null
+  },
+  {
+    "slug": "cook-county-septic-system-inc-atlanta",
+    "name": "Cook County Septic System, Inc.",
+    "city": "Atlanta",
+    "state": "GA",
+    "address": "",
+    "lat": 33.7544657,
+    "lng": -84.3898151,
+    "phone": "229-546-7675",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Certified septic system services statewide in Georgia.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-25 10:41:36",
+    "sentiment": null
+  },
+  {
+    "slug": "easy-clean-septic-atlanta",
+    "name": "Easy Clean Septic",
+    "city": "Atlanta",
+    "state": "GA",
+    "address": "",
+    "lat": 33.7544657,
+    "lng": -84.3898151,
+    "phone": "678-532-1276",
+    "website": "https://www.easycleanseptic.com",
+    "email": "customerservice@easycleanseptic.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Emergency septic services including inspections in Atlanta and surrounding areas.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-25 10:41:36",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "professional",
+        "knowledgeable",
+        "prompt service",
+        "fair pricing",
+        "honest",
+        "responsive"
+      ],
+      "highlights": [
+        {
+          "text": "Pumping out the tank was a Slam Dunk with Easy Clean Septic",
+          "sentiment": "positive"
+        },
+        {
+          "text": "10/10 will be using him going forward and recommending to any family and friends",
+          "sentiment": "positive"
+        },
+        {
+          "text": "He immediately gave me a super reasonable quote and fixed it on the spot in less than 40 mins",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Very honest and stand up guy as well. 5 stars service and I highly recommend!",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Easy Clean Septic receives overwhelmingly positive reviews praising professionalism, expertise, rapid response times, fair pricing, and owner Benjamin's honest and patient service approach."
+    }
+  },
+  {
+    "slug": "smart-septic-pros-atlanta",
+    "name": "Smart Septic Pros",
+    "city": "Atlanta",
+    "state": "GA",
+    "address": "",
+    "lat": 33.7544657,
+    "lng": -84.3898151,
+    "phone": "678-993-4545",
+    "website": "https://smartsepticpros.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Expert septic tank inspections for residential and commercial systems in metro Atlanta areas including Acworth, Alpharetta, Canton, and others.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-25 10:41:36",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "professional",
+        "knowledgeable",
+        "punctual",
+        "courteous",
+        "customer service",
+        "fair pricing"
+      ],
+      "highlights": [
+        {
+          "text": "thoroughly impressed. Their team was punctual, professional, and extremely knowledgeable.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Their team is top-notch \u2013 knowledgeable, efficient, and very courteous.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "They left the site cleaner than they found it, which is a big plus for me.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "would definitely call them again for any septic needs",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "All reviews are overwhelmingly positive, praising Smart Septic Pros for their professionalism, expertise, punctuality, and exceptional customer service."
+    }
+  },
+  {
+    "slug": "south-georgia-land-improvements-llc-atlanta",
+    "name": "South Georgia Land Improvements, LLC",
+    "city": "Atlanta",
+    "state": "GA",
+    "address": "",
+    "lat": 33.7544657,
+    "lng": -84.3898151,
+    "phone": "912-599-9792",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Certified septic tank installer services statewide in Georgia.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-25 10:41:36",
+    "sentiment": null
+  }
+]

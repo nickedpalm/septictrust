@@ -1,0 +1,63 @@
+[
+  {
+    "slug": "michiganpro-home-inspections-detroit",
+    "name": "MichiganPro Home Inspections",
+    "city": "Detroit",
+    "state": "MI",
+    "address": "",
+    "lat": 42.3315509,
+    "lng": -83.0466403,
+    "phone": "800-470-7938",
+    "website": "https://www.michiganpro.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Certified septic tank inspections, load testing, and plumbing inspections for over a decade.",
+    "certifications": [],
+    "services": [
+      "septic tank inspections",
+      "septic load testing",
+      "plumbing inspections"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-25 10:43:25",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.96,
+      "keywords": [
+        "professional",
+        "knowledgeable",
+        "friendly",
+        "thorough",
+        "caring",
+        "responsive"
+      ],
+      "highlights": [
+        {
+          "text": "We cannot sing high enough praises for this company. Bill was straightforward, thorough, and honest.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Mike is the best! He is knowledgeable, patient and helpful.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "I cannot thank Jan and Melvin enough for their quick, friendly and professional service",
+          "sentiment": "positive"
+        },
+        {
+          "text": "He is experienced and genuinely cares about the customer. Highly recommend Michigan pro.",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "MichiganPro Home Inspections receives overwhelmingly positive reviews praising staff for professionalism, expertise, thoroughness, and genuine customer care across all feedback."
+    }
+  }
+]

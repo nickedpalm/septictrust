@@ -1,0 +1,166 @@
+{
+  "name": "Septic System Inspectors",
+  "brandName": "SepticTrust",
+  "slug": "septictrust",
+  "domain": "septictrust.com",
+  "siteUrl": "https://septictrust.com",
+  "tagline": "Licensed septic inspectors, independently rated.",
+  "description": "The most comprehensive directory of NAWT-certified and state-licensed septic system inspectors, evaluators, and onsite wastewater professionals in the United States.",
+  "jobValue": "$300-700 per inspection",
+  "industry": "home_services",
+  "primaryKeyword": "septic system inspector",
+  "secondaryKeywords": [
+    "septic tank inspection",
+    "onsite wastewater evaluation",
+    "septic system evaluator",
+    "real estate septic inspection",
+    "NAWT certified inspector",
+    "drainfield inspection"
+  ],
+  "certifications": [
+    "NAWT CI (National Association of Wastewater Technicians Certified Inspector)",
+    "NAWT CSP (NAWT Certified Service Provider)",
+    "NOWRA Certified Professional",
+    "IAPMO Plumbing Inspector Certification",
+    "CPSS (Certified Professional Soil Scientist)",
+    "State Licensed Septic Inspector/Evaluator"
+  ],
+  "extraFields": [],
+  "cityPagePromptContext": "Septic system inspectors evaluate onsite wastewater systems for proper function, structural condition, and regulatory compliance.\nCredentialed professionals (NAWT CI, state-licensed inspectors/evaluators) perform visual assessments, tank pumping and inspection, dye testing, distribution box checks, and drainfield evaluation. Homebuyers and real estate agents commission inspections during property transactions; homeowners hire them when systems show signs of failure (slow drains, sewage odors, wet spots over the drainfield) or before adding living space that increases wastewater load. Reports document tank condition, baffle integrity, drainfield status, and recommended repairs or replacement timelines.\n",
+  "contactEmail": "contact@septictrust.com",
+  "buyerPersona": "homeowners and real-estate professionals",
+  "servicePhrase": "septic inspection",
+  "primaryCredential": "NAWT CI",
+  "buyerSearchContext": "when buying or selling a home, when a septic system shows signs of failure, or before adding a bedroom or major addition that increases wastewater load",
+  "editorialAuthor": {
+    "name": "Nick Palmer",
+    "title": "Founder & Lead Researcher",
+    "bio": "Nick built this directory to help homebuyers and homeowners find credentialed septic inspectors who provide unbiased evaluations \u2014 a conflict of interest he encountered firsthand when inspectors tied to pumping companies recommended costly repairs that an independent evaluator later deemed unnecessary.",
+    "linkedin": "https://linkedin.com/in/nickedpalmer"
+  },
+  "stripeSponsoredLink": "",
+  "stripeCityProLink": "",
+  "stripeFeaturedMonthlyLink": "https://buy.stripe.com/7sY00i6j8bBS2H2bYBa3u3k",
+  "stripeFeaturedAnnualLink": "https://buy.stripe.com/28EfZg8rg0Xe3L60fTa3u3l",
+  "stripeCityProMonthlyLink": "https://buy.stripe.com/28E14mdLA7lC2H22o1a3u3m",
+  "stripeCityProAnnualLink": "https://buy.stripe.com/eVq28qgXM9tK0yU9Qta3u3n",
+  "stripeFeaturedProductId": "prod_UFN25SE0aUvJEc",
+  "stripeCityProProductId": "prod_UFN2UN2hakkXfJ",
+  "stripeFeaturedMonthlyPriceId": "price_1TQAezCIgRyRDQ2Pau8xnqgU",
+  "stripeFeaturedAnnualPriceId": "price_1TQAf0CIgRyRDQ2PcaRt4Ufx",
+  "stripeCityProMonthlyPriceId": "price_1TQAf2CIgRyRDQ2Pg3ZHEKOM",
+  "stripeCityProAnnualPriceId": "price_1TQAf4CIgRyRDQ2PGaeWbItK",
+  "pricing": {
+    "featuredMonthlyUsd": 49,
+    "featuredAnnualUsd": 441,
+    "cityProMonthlyUsd": 149,
+    "cityProAnnualUsd": 1341
+  },
+  "listmonkListId": "15",
+  "listmonkTplMagicLink": "35",
+  "listmonkTplLeadNotify": "36",
+  "listmonkTplGuideDelivery": "37",
+  "ga4MeasurementId": "G-WGSLFMW6JY",
+  "turnstileSitekey": "",
+  "turnsiteSitekey": "",
+  "googleAnalyticsId": "G-WGSLFMW6JY",
+  "foundedYear": 2026,
+  "listings": {
+    "schema": [
+      {
+        "key": "state_licensed",
+        "type": "boolean",
+        "label": "State Licensed Septic Inspector/Evaluator",
+        "display": "badge",
+        "facet": true,
+        "scrape_hint": "Look for state license numbers or inspector/evaluator credentials (e.g., 'Virginia DEQ License #12345', 'Florida Septic Inspector Certified'), or explicit mentions of state licensure on homepage, about page, or footer."
+      },
+      {
+        "key": "years_experience",
+        "type": "number",
+        "label": "Years of Experience",
+        "display": "range",
+        "facet": false,
+        "unit": "years",
+        "scrape_hint": "Extract from 'About Us', team bios, or '20+ years serving [area]' statements; calculate from founding year if business start date is provided."
+      },
+      {
+        "key": "certifications",
+        "type": "multi_enum",
+        "label": "Professional Certifications",
+        "display": "pill_list",
+        "facet": true,
+        "enum": [
+          "NAWT Certified Inspector",
+          "NAWT Certified Service Provider",
+          "NOWRA Certified Professional",
+          "IAPMO Inspector",
+          "Soil Scientist (CPSS)"
+        ],
+        "scrape_hint": "Scan certifications section, team credentials, logos, or footer badges for NAWT, NOWRA, IAPMO, or soil science credentials; match acronyms and full names from the enum list."
+      },
+      {
+        "key": "camera_inspection_capable",
+        "type": "boolean",
+        "label": "Video/Camera Inspection Capable",
+        "display": "badge",
+        "facet": true,
+        "scrape_hint": "Check for mentions of 'camera inspection', 'video scoping', 'pipe camera', 'CCTV inspection', or photos showing pipe-interior views in services or methodology pages."
+      },
+      {
+        "key": "independent_from_installation",
+        "type": "boolean",
+        "label": "Independent (No Installation Ties)",
+        "display": "badge",
+        "facet": true,
+        "scrape_hint": "Look for statements like 'we do not perform installations or repairs', 'unbiased third-party inspection', 'no conflict of interest', or absence of septic installation, pumping, or repair services in the service offerings."
+      },
+      {
+        "key": "report_turnaround",
+        "type": "enum",
+        "label": "Report Turnaround Time",
+        "display": "text",
+        "facet": true,
+        "enum": [
+          "Same Day",
+          "24-48 Hours",
+          "3-5 Business Days",
+          "1 Week+"
+        ],
+        "scrape_hint": "Extract from service descriptions, FAQs, or 'What to Expect' sections; look for phrases like 'report delivered same day' or 'results within 48 hours'."
+      },
+      {
+        "key": "service_areas",
+        "type": "multi_enum",
+        "label": "Service Types Offered",
+        "display": "pill_list",
+        "facet": true,
+        "enum": [
+          "Residential Inspection",
+          "Commercial Inspection",
+          "Real Estate Transactions",
+          "Drainfield Evaluation",
+          "Dye Testing",
+          "Post-Repair Verification"
+        ],
+        "scrape_hint": "Parse services menu, homepage offerings, or industry-specific pages; match keywords like 'home septic inspection', 'buyer/seller inspections', 'drainfield assessment', 'dye test', or 'clearance inspection'."
+      },
+      {
+        "key": "phone",
+        "type": "phone",
+        "label": "Phone Number",
+        "display": "text",
+        "facet": false,
+        "scrape_hint": "Extract from header, footer, contact page, or click-to-call buttons; normalize to standard format (e.g., (555) 123-4567)."
+      },
+      {
+        "key": "website",
+        "type": "url",
+        "label": "Website",
+        "display": "link",
+        "facet": false,
+        "scrape_hint": "Capture primary domain from browser address bar, homepage links, or business listings; ensure full URL with https:// protocol."
+      }
+    ]
+  }
+}

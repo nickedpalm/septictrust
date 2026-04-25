@@ -1,0 +1,124 @@
+[
+  {
+    "slug": "gray-brothers-septic-portable-restrooms-philadelphia",
+    "name": "Gray Brothers Septic & Portable Restrooms",
+    "city": "Philadelphia",
+    "state": "PA",
+    "address": "Not provided",
+    "lat": 39.9527237,
+    "lng": -75.1635262,
+    "phone": "Not provided",
+    "website": "https://graybrothersseptic.com",
+    "email": "graybrothersseptic@gmail.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "PSMA-certified septic system inspection company serving Chester, Delaware, and Montgomery Counties with thorough system condition and functionality assessments.",
+    "certifications": [],
+    "services": [
+      "PSMA-certified septic inspections",
+      "System condition assessment"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-25 10:41:18",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.97,
+      "keywords": [
+        "responsive",
+        "knowledgeable",
+        "professional",
+        "emergency response",
+        "excellent service",
+        "educational",
+        "respectful"
+      ],
+      "highlights": [
+        {
+          "text": "Gray Brothers are the best. Bari promptly returned my call and coached me through a diagnosis.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Excellent response to an emergency...technician Andrew was there in less than 2 hours.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Paul welcomed the opportunity to educate me...I highly recommend Gray Brothers.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Denise and Bari are amazing at the top notch customer service they offer.",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Exceptionally positive reputation with consistent praise for responsive, knowledgeable staff and fast emergency response times across both commercial and residential customers."
+    }
+  },
+  {
+    "slug": "win-home-inspection-philadelphia",
+    "name": "WIN Home Inspection",
+    "city": "Philadelphia",
+    "state": "PA",
+    "address": "Not provided",
+    "lat": 39.9527237,
+    "lng": -75.1635262,
+    "phone": "Not provided",
+    "website": "https://wini.com",
+    "email": "franchising@wini.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Thorough septic inspection services utilizing dye-and-load testing to ensure optimal system function and detect potential issues. Serves Philadelphia, Lansdale, Norristown, Bucks, and Montgomery Counties.",
+    "certifications": [],
+    "services": [
+      "Septic system inspection",
+      "Dye-and-load testing",
+      "Component examination"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-25 10:41:18",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "thorough",
+        "professional",
+        "friendly",
+        "patient",
+        "helpful",
+        "quick service"
+      ],
+      "highlights": [
+        {
+          "text": "Best home inspection I've ever had. Very friendly and extremely thorough.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Josh was super helpful, patient, explained things well, and offered to be of assistance in the future.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "WIN put us at ease as a first-time home buyer.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "We strongly recommend using WIN Home Inspections.",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "WIN Home Inspection has an overwhelmingly positive reputation, with reviewers consistently praising their thoroughness, professionalism, friendliness, and patient customer communication across all reviews."
+    }
+  }
+]

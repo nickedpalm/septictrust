@@ -1,0 +1,305 @@
+[
+  {
+    "slug": "hines-septic-service-washington-dc",
+    "name": "Hines Septic Service",
+    "city": "Washington",
+    "state": "DC",
+    "address": "",
+    "lat": 38.8950982,
+    "lng": -77.0363849,
+    "phone": "208-487-4868",
+    "website": "https://hinessepticouterbanks.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Licensed septic service offering expert installation, repair, maintenance, and inspections meeting local codes in District of Columbia.",
+    "certifications": [],
+    "services": [
+      "installation",
+      "repair",
+      "maintenance",
+      "inspection"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-25 10:44:53",
+    "sentiment": null
+  },
+  {
+    "slug": "homeland-environmental-washington-dc",
+    "name": "Homeland Environmental",
+    "city": "Washington",
+    "state": "DC",
+    "address": "",
+    "lat": 38.8950982,
+    "lng": -77.0363849,
+    "phone": "4414830249",
+    "website": "https://www.homelandhealthyhomes.com",
+    "email": "info@homelandhealthyhomes.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Offers comprehensive septic inspections, sewer inspections, and related environmental services seven days a week.",
+    "certifications": [],
+    "services": [
+      "septic inspections",
+      "sewer inspections",
+      "radon testing",
+      "well testing"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-25 10:44:53",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.96,
+      "keywords": [
+        "professional",
+        "detailed",
+        "knowledgeable",
+        "responsive",
+        "trustworthy",
+        "on-time"
+      ],
+      "highlights": [
+        {
+          "text": "They have saved my clients THOUSANDS of dollars by clearly inspecting",
+          "sentiment": "positive"
+        },
+        {
+          "text": "CUSTOMER SERVICE HAS BEEN AMAZING!!!",
+          "sentiment": "positive"
+        },
+        {
+          "text": "The inspector is extremely detailed and knowledgeable",
+          "sentiment": "positive"
+        },
+        {
+          "text": "I absolutely love Home Land Environmental!",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Overwhelmingly positive reviews praising professional expertise, detailed inspections, responsive customer service, and trustworthiness in well and septic system inspections."
+    }
+  },
+  {
+    "slug": "len-the-plumber-heating-air-llc-washington-dc",
+    "name": "Len The Plumber Heating & Air, LLC",
+    "city": "Washington",
+    "state": "DC",
+    "address": "",
+    "lat": 38.8950982,
+    "lng": -77.0363849,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Top-rated septic tank service provider in Washington DC.",
+    "certifications": [],
+    "services": [
+      "septic tank services"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-25 10:44:53",
+    "sentiment": null
+  },
+  {
+    "slug": "magnolia-companies-washington-dc",
+    "name": "Magnolia Companies",
+    "city": "Washington",
+    "state": "DC",
+    "address": "",
+    "lat": 38.8950982,
+    "lng": -77.0363849,
+    "phone": "6666666667",
+    "website": "https://magnoliacompanies.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides full range of septic tank services including treatment, cleaning, inspection, and maintenance in Washington, DC area.",
+    "certifications": [],
+    "services": [
+      "septic tank treatment",
+      "cleaning",
+      "inspection",
+      "maintenance"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-25 10:44:53",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.95,
+      "keywords": [
+        "professional",
+        "efficient",
+        "honest",
+        "knowledgeable",
+        "thorough",
+        "reliable",
+        "competitive pricing"
+      ],
+      "highlights": [
+        {
+          "text": "Magnolia Plumbing will always be my 1st choice.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "I couldn't have asked for anything more.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "incredibly professional and clean while working",
+          "sentiment": "positive"
+        },
+        {
+          "text": "pricing is very competitive",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Magnolia Companies receives uniformly positive reviews praising exceptional professionalism, efficiency, honesty, and competitive pricing across HVAC and plumbing services."
+    }
+  },
+  {
+    "slug": "red-carpet-home-inspections-washington-dc",
+    "name": "Red Carpet Home Inspections",
+    "city": "Washington",
+    "state": "DC",
+    "address": "",
+    "lat": 38.8950982,
+    "lng": -77.0363849,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides septic inspections as part of home inspection services in Washington DC.",
+    "certifications": [],
+    "services": [
+      "septic inspections",
+      "home inspections"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-25 10:44:53",
+    "sentiment": null
+  },
+  {
+    "slug": "roto-rooter-plumbing-water-cleanup-washington-dc",
+    "name": "Roto-Rooter Plumbing & Water Cleanup",
+    "city": "Washington",
+    "state": "DC",
+    "address": "",
+    "lat": 38.8950982,
+    "lng": -77.0363849,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Highly-rated local septic tank pro in Washington DC area.",
+    "certifications": [],
+    "services": [
+      "septic tank services"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-25 10:44:53",
+    "sentiment": null
+  },
+  {
+    "slug": "sila-heating-cooling-and-plumbing-washington-dc",
+    "name": "Sila Heating, Cooling and Plumbing",
+    "city": "Washington",
+    "state": "DC",
+    "address": "",
+    "lat": 38.8950982,
+    "lng": -77.0363849,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Highly-rated septic tank pro providing services in Washington DC.",
+    "certifications": [],
+    "services": [
+      "septic tank services"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-25 10:44:53",
+    "sentiment": null
+  },
+  {
+    "slug": "sutton-and-sons-plumbing-washington-dc",
+    "name": "Sutton And Son's Plumbing",
+    "city": "Washington",
+    "state": "DC",
+    "address": "",
+    "lat": 38.8950982,
+    "lng": -77.0363849,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Local septic tank pro serving Washington DC.",
+    "certifications": [],
+    "services": [
+      "septic tank services"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-25 10:44:53",
+    "sentiment": null
+  }
+]

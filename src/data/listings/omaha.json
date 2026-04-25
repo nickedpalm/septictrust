@@ -1,0 +1,110 @@
+[
+  {
+    "slug": "crown-pumping-omaha",
+    "name": "Crown Pumping",
+    "city": "Omaha",
+    "state": "NE",
+    "address": "",
+    "lat": 41.2587459,
+    "lng": -95.9383758,
+    "phone": "1776806121",
+    "website": "https://crownpumping.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "",
+    "certifications": [],
+    "services": [
+      "Septic inspections",
+      "Pumping",
+      "Maintenance"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-25 10:44:32",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.75,
+      "keywords": [
+        "Septic inspections",
+        "Pumping",
+        "Maintenance"
+      ],
+      "highlights": [
+        {
+          "text": "Comprehensive septic inspections",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Thorough evaluations",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Local code adherence",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": ""
+    }
+  },
+  {
+    "slug": "nebraska-septic-omaha",
+    "name": "Nebraska Septic",
+    "city": "Omaha",
+    "state": "NE",
+    "address": "",
+    "lat": 41.2587459,
+    "lng": -95.9383758,
+    "phone": "(402) 432-1082",
+    "website": "https://nebraskaseptic.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "",
+    "certifications": [],
+    "services": [
+      "Septic inspections",
+      "Installation",
+      "Emergency response"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-25 10:44:32",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.75,
+      "keywords": [
+        "Septic inspections",
+        "Installation",
+        "Emergency response"
+      ],
+      "highlights": [
+        {
+          "text": "Master installer and inspector",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Septic emergency services",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Combat veteran owned",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": ""
+    }
+  }
+]

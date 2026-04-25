@@ -1,0 +1,69 @@
+[
+  {
+    "slug": "aaa-septic-virginia-beach",
+    "name": "AAA Septic",
+    "city": "Virginia Beach",
+    "state": "VA",
+    "address": "Not provided",
+    "lat": 36.8496579,
+    "lng": -75.9760751,
+    "phone": "Not provided",
+    "website": "https://www.aaasepticva.com/real-estate-inspections",
+    "email": "1eeb89147c984dc6bc3ffafd9e6cd089@sentry.wixpress.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provider of variety of septic inspections from basic septic tank inspections to full inspection of all system components",
+    "certifications": [],
+    "services": [
+      "septic tank inspections",
+      "full system component inspections"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-25 10:42:14",
+    "sentiment": null
+  },
+  {
+    "slug": "soils-inc-virginia-beach",
+    "name": "Soils Inc.",
+    "city": "Virginia Beach",
+    "state": "VA",
+    "address": "Not provided",
+    "lat": 36.8496579,
+    "lng": -75.9760751,
+    "phone": "Not provided",
+    "website": "https://soils-inc.com/septic-inspection-virginia/",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 5.0,
+    "review_count": 0,
+    "description": "Thorough septic inspections ensuring system efficiency, compliance with health regulations, and early detection of potential issues",
+    "certifications": [],
+    "services": [
+      "septic inspections"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-25 10:42:14",
+    "sentiment": {
+      "label": "positive",
+      "score": 1.0,
+      "keywords": [
+        "septic inspections"
+      ],
+      "highlights": [],
+      "summary": "Thorough septic inspections ensuring system efficiency, compliance with health regulations, and early detection of potential issues"
+    }
+  }
+]

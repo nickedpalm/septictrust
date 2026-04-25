@@ -1,0 +1,132 @@
+generated_at: '2026-04-25T13:10:37+00:00'
+refs:
+  cf.d1_db:
+    extra:
+      binding_name: LEADS_DB
+    id: bf200652-8c9c-4647-b9c2-3ca1e195b04e
+    kind: cf.d1_db
+    name: directory_septictrust
+  cf.dns_records:
+    extra:
+      content: septictrust.pages.dev
+      zone_id: f282fd539619035fa6b675e2e788ea3e
+    id: 028981a3c746cb8573de306ed0440e88
+    kind: cf.dns_records
+    name: septictrust.com
+  cf.email_routing:
+    extra:
+      enabled: true
+    id: f282fd539619035fa6b675e2e788ea3e
+    kind: cf.email_routing
+    name: septictrust.com
+  cf.pages_project:
+    extra:
+      subdomain: septictrust.pages.dev
+    id: septictrust
+    kind: cf.pages_project
+    name: septictrust
+  cf.r2_bucket:
+    extra:
+      binding_name: PHOTOS
+    id: septictrust-photos
+    kind: cf.r2_bucket
+    name: septictrust-photos
+  cf.turnstile:
+    extra:
+      secret: ''
+    id: 0x4AAAAAADDIJOR5sD7tJ3mE
+    kind: cf.turnstile
+    name: septictrust
+  content.enrich:
+    extra:
+      exported: 84
+    id: /home/nick/directory-factory/factory/verticals/septictrust/src/data/listings
+    kind: content.enrich
+    name: septictrust
+  content.faqs:
+    extra:
+      count: 12
+    id: /home/nick/directory-factory/factory/verticals/septictrust/src/data/faqs.json
+    kind: content.faqs
+    name: septictrust
+  content.generate:
+    extra:
+      blog_posts: 27
+      cities: 68
+    id: /home/nick/directory-factory/factory/verticals/septictrust/src/content
+    kind: content.generate
+    name: septictrust
+  content.images:
+    extra:
+      articles: '16'
+      cities: '68'
+    id: /home/nick/directory-factory/factory/verticals/septictrust/images.json
+    kind: content.images
+    name: septictrust
+  content.interlink:
+    extra:
+      stamp_mtime: '1777119912.4527113'
+    id: /home/nick/directory-factory/factory/verticals/septictrust/.interlink-stamp
+    kind: content.interlink
+    name: septictrust
+  content.lead_magnets:
+    extra:
+      count: 3
+    id: /home/nick/directory-factory/factory/verticals/septictrust/src/data/guides.json
+    kind: content.lead_magnets
+    name: septictrust
+  content.scrape:
+    extra:
+      count: 84
+    id: /home/nick/directory-factory/factory/verticals/septictrust/pipeline.db
+    kind: content.scrape
+    name: septictrust
+  ga4.property:
+    extra:
+      measurement_id: G-WGSLFMW6JY
+    id: G-WGSLFMW6JY
+    kind: ga4.property
+    name: septictrust
+  github.repo:
+    extra: {}
+    id: nickedpalm/septictrust
+    kind: github.repo
+    name: nickedpalm/septictrust
+  gsc.verify:
+    extra:
+      api_verified: true
+      content: google-site-verification=n5jttDvwE_R1EGjTDvDZguzYKfKnwE_lIQmIEhPFxoE
+    id: b54e183f6f7ab8d98574448cf7ba75e7
+    kind: gsc.verify
+    name: septictrust.com
+  local.colors:
+    extra:
+      primary: '#1fe077'
+    id: /home/nick/directory-factory/factory/verticals/septictrust/colors.json
+    kind: local.colors
+    name: septictrust
+  local.logos:
+    extra:
+      copied: 11
+    id: /home/nick/directory-factory/factory/verticals/septictrust/public
+    kind: local.logos
+    name: septictrust
+  local.scaffold:
+    extra:
+      domain: septictrust.com
+    id: /home/nick/directory-factory/factory/verticals/septictrust/vertical.json
+    kind: local.scaffold
+    name: septictrust
+  local.template_sync:
+    extra:
+      count: '20'
+      synced: src/components,src/pages,src/layouts,src/utils,src/lib,src/scripts,src/types,src/assets/styles,src/assets/fonts,_functions,migrations,src/config.ts,src/env.d.ts,src/types.d.ts,src/navigation.ts,astro.config.ts,tailwind.config.js,tsconfig.json,public/_headers,public/_redirects
+    id: /home/nick/directory-factory/factory/verticals/septictrust
+    kind: local.template_sync
+    name: septictrust
+  ses.domain_verify:
+    extra:
+      dkim_count: 3
+    id: septictrust.com
+    kind: ses.domain_verify
+    name: septictrust.com

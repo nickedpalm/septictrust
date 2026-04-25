@@ -1,0 +1,76 @@
+[
+  {
+    "slug": "ny-environmental-septic-inspections-new-york",
+    "name": "NY Environmental Septic Inspections",
+    "city": "New York",
+    "state": "NY",
+    "address": "",
+    "lat": 40.7127281,
+    "lng": -74.0060152,
+    "phone": "",
+    "website": "https://www.nyenvironmentalsepticinspection.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Family-owned with over 15 years experience, specializing solely in unbiased septic system inspections for residential and commercial.",
+    "certifications": [],
+    "services": [
+      "septic inspections",
+      "environmental services"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-25 10:40:39",
+    "sentiment": null
+  },
+  {
+    "slug": "sherwood-inspection-services-llc-new-york",
+    "name": "Sherwood Inspection Services, LLC",
+    "city": "New York",
+    "state": "NY",
+    "address": "",
+    "lat": 40.7127281,
+    "lng": -74.0060152,
+    "phone": "1777114420",
+    "website": "https://sherwoodinspection.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides thorough septic inspections using cutting-edge technology like sewer cameras to assess the entire system from tank to drain field.",
+    "certifications": [],
+    "services": [
+      "septic inspections",
+      "sewer cameras"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-25 10:40:39",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.75,
+      "keywords": [
+        "septic inspections",
+        "sewer cameras"
+      ],
+      "highlights": [
+        {
+          "text": "I recently utilized Sherwood Inspection Services, LLC for a home inspection and was thoroughly impressed by her exceptional service.",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Provides thorough septic inspections using cutting-edge technology like sewer cameras to assess the entire system from tank to drain field."
+    }
+  }
+]

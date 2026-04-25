@@ -1,0 +1,94 @@
+[
+  {
+    "slug": "arizona-septic-tank-phoenix",
+    "name": "Arizona Septic Tank",
+    "city": "Phoenix",
+    "state": "AZ",
+    "address": "Not provided",
+    "lat": 33.4484367,
+    "lng": -112.074141,
+    "phone": "602-362-7378",
+    "website": "https://wellsseptictank.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Full-service septic contractor providing design, permitting, engineering, and installation for standard and alternative septic systems. Offers service after installation including pumping and cleaning across Phoenix metro area.",
+    "certifications": [],
+    "services": [
+      "septic design",
+      "septic permitting",
+      "septic engineering",
+      "septic installation",
+      "septic pumping",
+      "septic cleaning"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-25 10:42:53",
+    "sentiment": null
+  },
+  {
+    "slug": "homefield-phoenix",
+    "name": "HomeField",
+    "city": "Phoenix",
+    "state": "AZ",
+    "address": "Not provided",
+    "lat": 33.4484367,
+    "lng": -112.074141,
+    "phone": "Not provided",
+    "website": "https://www.homefieldonsite.com",
+    "email": "info@homefieldus.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Phoenix Arizona's ADEQ septic inspections service providing fast and worry-free inspection services in the East Valley area.",
+    "certifications": [],
+    "services": [
+      "ADEQ septic inspections"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-25 10:42:53",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "knowledgeable",
+        "responsive",
+        "friendly",
+        "loyal",
+        "educational"
+      ],
+      "highlights": [
+        {
+          "text": "This will be the only company that I ever use again!",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Truly impressed from Start to Finish!",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Really friendly and knowledgeable.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "They have earned a lifetime customer.",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "HomeField earns exceptional customer loyalty through knowledgeable, friendly service and responsive educational support."
+    }
+  }
+]

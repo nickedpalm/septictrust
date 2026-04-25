@@ -1,0 +1,59 @@
+[
+  {
+    "slug": "bradley-inspection-services-llc-nashville",
+    "name": "Bradley Inspection Services, LLC",
+    "city": "Nashville",
+    "state": "TN",
+    "address": "",
+    "lat": 36.1622767,
+    "lng": -86.7742984,
+    "phone": "(615) 426-4181",
+    "website": "https://www.bradleyinspection.net",
+    "email": "bradley@bradleyinspection.net",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "First responder owned and operated, providing high-quality septic system inspections for residential and commercial clients in Nashville, TN since 2004.[3]",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-25 10:42:20",
+    "sentiment": {
+      "label": "mixed",
+      "score": 0.58,
+      "keywords": [
+        "thorough",
+        "responsive",
+        "professional",
+        "missed items",
+        "available",
+        "customer service"
+      ],
+      "highlights": [
+        {
+          "text": "Brad always meets deadlines with scheduling and is quick to respond",
+          "sentiment": "positive"
+        },
+        {
+          "text": "These guys are the best in the biz! They're ALWAYS available for questions",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Inspector missed many items on inspection report which cost me a lot of money",
+          "sentiment": "negative"
+        },
+        {
+          "text": "Once inspection complete he returned one phone call, then did not return emails",
+          "sentiment": "negative"
+        }
+      ],
+      "summary": "Mixed reputation: professionalism and thoroughness praised by 4 of 6 reviewers, but serious quality control failures (missed critical defects) and poor post-inspection communication undermine trust and result in significant costs for affected customers."
+    }
+  }
+]

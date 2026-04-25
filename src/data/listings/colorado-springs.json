@@ -1,0 +1,125 @@
+[
+  {
+    "slug": "advanced-septic-llc-colorado-springs",
+    "name": "Advanced Septic, LLC",
+    "city": "Colorado Springs",
+    "state": "CO",
+    "address": "",
+    "lat": 38.8339578,
+    "lng": -104.825348,
+    "phone": "(719) 394-9080",
+    "website": "https://advancedsepticco.com",
+    "email": "brian@advancedsepticco.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Septic drain field specialists offering inspections, rejuvenation, and installation in El Paso, Pueblo, Douglas, and Teller Counties.",
+    "certifications": [],
+    "services": [
+      "septic inspections",
+      "drain field repair",
+      "installation"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-25 10:42:45",
+    "sentiment": null
+  },
+  {
+    "slug": "brick-and-mortar-inspections-inc-colorado-springs",
+    "name": "Brick and Mortar Inspections, Inc.",
+    "city": "Colorado Springs",
+    "state": "CO",
+    "address": "",
+    "lat": 38.8339578,
+    "lng": -104.825348,
+    "phone": "719-648-2835",
+    "website": "https://www.bandmhomeinspections.com",
+    "email": "atbooking@bandmhomeinspections.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Performs thorough septic evaluations including tank, baffles, pump, distribution box, and drain field checks.",
+    "certifications": [],
+    "services": [
+      "septic inspections",
+      "home inspections"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-25 10:42:45",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "thorough",
+        "professional",
+        "friendly",
+        "excellent",
+        "explains well",
+        "courteous"
+      ],
+      "highlights": [
+        {
+          "text": "Excellent, very thorough.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Greg was very thorough and explained everything to us in detail.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Kevin was very upfront, professional and courteous. Overall a fantastic experience.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "He was polite and friendly. Would recommend.",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Brick and Mortar Inspections consistently delivers excellent, thorough home inspections with professional, friendly inspectors who communicate clearly and make customers feel confident in their purchases."
+    }
+  },
+  {
+    "slug": "uneek-septic-services-colorado-springs",
+    "name": "Uneek Septic Services",
+    "city": "Colorado Springs",
+    "state": "CO",
+    "address": "",
+    "lat": 38.8339578,
+    "lng": -104.825348,
+    "phone": "793300.1221",
+    "website": "https://uneeksepticservices.com",
+    "email": "teresa@uneeksepticservices.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Provides septic inspections, pumping, repair, and installation services.",
+    "certifications": [],
+    "services": [
+      "septic inspections",
+      "pumping",
+      "repair",
+      "installation"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-25 10:42:45",
+    "sentiment": null
+  }
+]

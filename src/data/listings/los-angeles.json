@@ -1,0 +1,215 @@
+[
+  {
+    "slug": "abbott-septic-los-angeles",
+    "name": "Abbott Septic",
+    "city": "Los Angeles",
+    "state": "CA",
+    "address": "",
+    "lat": 34.0536909,
+    "lng": -118.242766,
+    "phone": "7607449096",
+    "website": "https://abbottseptictankpumping.com",
+    "email": "abbottsepticmktg@gmail.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Trusted locally owned company providing septic system inspections and certificates of inspection for buyers and realtors in San Diego County.",
+    "certifications": [],
+    "services": [
+      "septic inspections",
+      "certifications"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-25 10:40:31",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.95,
+      "keywords": [
+        "professional",
+        "on-time",
+        "emergency response",
+        "helpful",
+        "reasonable rates",
+        "reliable"
+      ],
+      "highlights": [
+        {
+          "text": "They arrived on time and were professional",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Ran into an emergency late last night and Abbott septic was able to come out first thing in the morning",
+          "sentiment": "positive"
+        },
+        {
+          "text": "They shared tips for septic tank maintenance and rates were reasonable",
+          "sentiment": "positive"
+        },
+        {
+          "text": "I will definitely be using them in the future and highly recommend",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Abbott Septic is highly regarded for professional emergency response, timely service, helpful guidance, and competitive pricing, with strong customer loyalty and recommendation."
+    }
+  },
+  {
+    "slug": "advanced-sanitation-los-angeles",
+    "name": "Advanced Sanitation",
+    "city": "Los Angeles",
+    "state": "CA",
+    "address": "",
+    "lat": 34.0536909,
+    "lng": -118.242766,
+    "phone": "(805) 484-3282",
+    "website": "https://www.advancedsanitation.com",
+    "email": "info@advancedsanitation.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides septic tank inspection, repair, pumping, installation, and cleaning services in Ventura County, CA.",
+    "certifications": [],
+    "services": [
+      "septic inspections",
+      "pumping",
+      "repair",
+      "installation",
+      "cleaning"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-25 10:40:31",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.95,
+      "keywords": [
+        "professional",
+        "efficient",
+        "reliable",
+        "experienced",
+        "on-time",
+        "personable"
+      ],
+      "highlights": [
+        {
+          "text": "We've used Advanced Sanitation for routine pumping for 30 years",
+          "sentiment": "positive"
+        },
+        {
+          "text": "They are my go-to service for my septic tank",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Everything was done on schedule and we are very pleased",
+          "sentiment": "positive"
+        },
+        {
+          "text": "The crew is very experienced and personable",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Consistently praised for professionalism, reliability, and punctual service with exceptional 30-year customer loyalty demonstrating trustworthiness."
+    }
+  },
+  {
+    "slug": "center-septic-los-angeles",
+    "name": "Center Septic",
+    "city": "Los Angeles",
+    "state": "CA",
+    "address": "",
+    "lat": 34.0536909,
+    "lng": -118.242766,
+    "phone": "(760) 749-0402",
+    "website": "https://centerseptic.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides septic system inspection and certification including pumping, thorough inspection, 6-page report with photos, and certification or repair recommendations.",
+    "certifications": [],
+    "services": [
+      "septic inspections",
+      "certifications",
+      "pumping"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-25 10:40:31",
+    "sentiment": null
+  },
+  {
+    "slug": "superior-on-site-solutions-los-angeles",
+    "name": "Superior On-Site Solutions",
+    "city": "Los Angeles",
+    "state": "CA",
+    "address": "",
+    "lat": 34.0536909,
+    "lng": -118.242766,
+    "phone": "916-436-8457",
+    "website": "https://www.sosonsiteca.net",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Source for all California septic inspections.",
+    "certifications": [],
+    "services": [
+      "septic inspections"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-25 10:40:31",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.88,
+      "keywords": [
+        "responsive",
+        "knowledgeable",
+        "excellent service",
+        "professional",
+        "helpful",
+        "reliable"
+      ],
+      "highlights": [
+        {
+          "text": "These guys have fantastic service! Refreshing to have a company who is responsive, courteous, and super knowledgeable.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "The business owner took the time to respond personally and gave me free, expert advice. That says a lot about how this company does business.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "They will be our service contractor for our future needs. We would recommend them highly!",
+          "sentiment": "positive"
+        },
+        {
+          "text": "As a septic system company they do a good job. They keep my system running and handle all the paperwork with County.",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Superior On-Site Solutions earns consistently high praise for responsive, knowledgeable service, with customers highlighting personal attention, expert guidance, and strong long-term relationships."
+    }
+  }
+]

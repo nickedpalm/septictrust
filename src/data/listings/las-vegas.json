@@ -1,0 +1,90 @@
+[
+  {
+    "slug": "joes-sanitation-cs-waste-solutions-las-vegas",
+    "name": "Joe's Sanitation - C&S Waste Solutions",
+    "city": "Las Vegas",
+    "state": "NV",
+    "address": "Las Vegas, NV 89115",
+    "lat": 36.1674263,
+    "lng": -115.1484131,
+    "phone": "702-651-0022",
+    "website": "https://candswaste.com/locations/nevada/pahrump/joes-sanitation/",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Offers septic tank inspections including internal inspections with pumping and cleaning.",
+    "certifications": [],
+    "services": [
+      "septic inspections",
+      "tank pumping",
+      "locate tank"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-25 10:44:06",
+    "sentiment": null
+  },
+  {
+    "slug": "las-vegas-septic-service-las-vegas",
+    "name": "Las Vegas Septic Service",
+    "city": "Las Vegas",
+    "state": "NV",
+    "address": "",
+    "lat": 36.1674263,
+    "lng": -115.1484131,
+    "phone": "1000000000",
+    "website": "https://lasvegassepticservice.com/",
+    "email": "lasvegassepticservice@gmail.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Specializes in in-depth septic inspections, repairs, and replacements in Las Vegas and surrounding areas.",
+    "certifications": [],
+    "services": [
+      "septic inspections",
+      "repairs",
+      "replacements"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-25 10:44:06",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.97,
+      "keywords": [
+        "quick service",
+        "knowledgeable",
+        "friendly",
+        "thorough work",
+        "professional",
+        "fair pricing"
+      ],
+      "highlights": [
+        {
+          "text": "Top notch. No BS, no upsell. Just good work.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "William was pleasant, understanding and informative. I would recommend to anyone.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Tank filled Saturday 4pm...pumped out and done by 5:30pm. Will call them from now on.",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Las Vegas Septic Service receives overwhelming praise for quick response times, knowledgeable and friendly staff, quality thorough work, and fair pricing."
+    }
+  }
+]

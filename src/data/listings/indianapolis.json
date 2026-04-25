@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "patriot-home-and-septic-inspections-llc-indianapolis",
+    "name": "Patriot Home and Septic Inspections LLC",
+    "city": "Indianapolis",
+    "state": "IN",
+    "address": "",
+    "lat": 39.7683331,
+    "lng": -86.1583502,
+    "phone": "1582483811",
+    "website": "https://patriothomeandseptic.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "IOWPA certified septic inspection company specializing in real estate transaction inspections. Veteran owned and operated.",
+    "certifications": [],
+    "services": [
+      "septic system inspection",
+      "real estate transaction inspections"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-25 10:43:15",
+    "sentiment": null
+  }
+]

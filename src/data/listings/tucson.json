@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "gross-septic-pumping-tucson",
+    "name": "Gross Septic Pumping",
+    "city": "Tucson",
+    "state": "AZ",
+    "address": "Not provided",
+    "lat": 32.2228765,
+    "lng": -110.974847,
+    "phone": "Not provided",
+    "website": "https://www.grossseptic.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Locally owned and operated company with over 60 years of experience serving Tucson and Southern Arizona. Specializes in septic tank pumping, inspections, and installations for residential and commercial properties.",
+    "certifications": [],
+    "services": [
+      "septic inspections",
+      "septic tank pumping",
+      "septic installations",
+      "ADEQ certifications"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-25 10:42:53",
+    "sentiment": null
+  }
+]

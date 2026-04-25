@@ -1,0 +1,55 @@
+[
+  {
+    "slug": "texinspec-dallas",
+    "name": "TexInspec",
+    "city": "Dallas",
+    "state": "TX",
+    "address": "",
+    "lat": 32.7762719,
+    "lng": -96.7968559,
+    "phone": "1765804994",
+    "website": "https://texinspec.com",
+    "email": "ClientCare@TexInspec.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Certified septic system inspections in Dallas-Fort Worth area, including tank integrity, leach field, distribution box checks, sewage backup detection, and draining issues. In business since 1985.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-25 10:40:49",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.82,
+      "keywords": [
+        "coaching",
+        "collaborative",
+        "leadership",
+        "capability building",
+        "connections",
+        "great"
+      ],
+      "highlights": [
+        {
+          "text": "I love that moment when we find the connections between organisations and envisage the initiative",
+          "sentiment": "positive"
+        },
+        {
+          "text": "He was great in planting the seed and allowing the group to transition into a collaborative discussion",
+          "sentiment": "positive"
+        },
+        {
+          "text": "We bring a strong interest in coaching and capability building, with an emphasis on emotional",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "TexInspec receives consistently positive sentiment from senior leadership for fostering collaborative environments and building organizational capability through coaching."
+    }
+  }
+]

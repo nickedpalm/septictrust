@@ -1,0 +1,200 @@
+[
+  {
+    "slug": "homeland-environmental-baltimore",
+    "name": "Homeland Environmental",
+    "city": "Baltimore",
+    "state": "MD",
+    "address": "",
+    "lat": 39.2908816,
+    "lng": -76.610759,
+    "phone": "4414830249",
+    "website": "https://www.homelandhealthyhomes.com",
+    "email": "info@homelandhealthyhomes.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Offers septic inspections along with sewer inspections, radon testing, well yield testing, water sampling, and mold inspections. Has four locations in Maryland with in-house labs.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-25 10:42:27",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.97,
+      "keywords": [
+        "knowledgeable",
+        "professional",
+        "responsive",
+        "on-time",
+        "trusted partner",
+        "customer service"
+      ],
+      "highlights": [
+        {
+          "text": "I absolutely love Home Land Environmental!",
+          "sentiment": "positive"
+        },
+        {
+          "text": "CUSTOMER SERVICE HAS BEEN AMAZING!!! Amanda and Nick went out of their way",
+          "sentiment": "positive"
+        },
+        {
+          "text": "#1 trusted partner to inspect wells and septic systems. They have saved my clients THOUSANDS of dollars",
+          "sentiment": "positive"
+        },
+        {
+          "text": "extremely detailed and knowledgeable... clear and concise report, with no ambiguity",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Homeland Environmental has exceptional reputation with consistently outstanding reviews praising expert inspections, professional staff, responsive customer service, and trustworthiness across all customer segments."
+    }
+  },
+  {
+    "slug": "next-day-inspect-baltimore",
+    "name": "Next Day Inspect",
+    "city": "Baltimore",
+    "state": "MD",
+    "address": "",
+    "lat": 39.2908816,
+    "lng": -76.610759,
+    "phone": "",
+    "website": "https://nextdayinspect.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Provides comprehensive septic inspections in Maryland only, evaluating tank, pipes, drain field, and system performance to identify issues, clogs, leaks, and hazards.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-25 10:42:27",
+    "sentiment": null
+  },
+  {
+    "slug": "tri-county-pumps-baltimore",
+    "name": "Tri-County Pumps",
+    "city": "Baltimore",
+    "state": "MD",
+    "address": "",
+    "lat": 39.2908816,
+    "lng": -76.610759,
+    "phone": "3013270305",
+    "website": "https://www.tricountypumps.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Offers residential septic system inspections, repairs, and installations for homes in Maryland, Virginia, and West Virginia.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-25 10:42:27",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.94,
+      "keywords": [
+        "professional",
+        "courteous",
+        "on-time",
+        "quality work",
+        "responsive",
+        "knowledgeable"
+      ],
+      "highlights": [
+        {
+          "text": "Technicians were on time and on point; the team was professional, informative, tidy, and courteous!",
+          "sentiment": "positive"
+        },
+        {
+          "text": "I am 100% disabled and did a lot out of their way to help us. Thank you for your GREAT service.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "They quoted me higher than competitors but since I knew the quality of work, I had no issue paying their prices.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Made it a priority to come out, diagnose the issue and repair same day! Professional and great prices!",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Tri-County Pumps has exceptional reputation with universally positive reviews praising professionalism, responsiveness, quality craftsmanship, and compassionate customer service."
+    }
+  },
+  {
+    "slug": "young-septic-service-baltimore",
+    "name": "Young Septic Service",
+    "city": "Baltimore",
+    "state": "MD",
+    "address": "",
+    "lat": 39.2908816,
+    "lng": -76.610759,
+    "phone": "443-775-7353",
+    "website": "https://youngseptic.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Specializes in thorough and professional septic tank inspections for property transfers in Maryland, providing detailed assessments for system functionality and compliance.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-25 10:42:27",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "professional",
+        "knowledgeable",
+        "friendly",
+        "responsive",
+        "honest",
+        "informative"
+      ],
+      "highlights": [
+        {
+          "text": "It felt like old school service and that's hard to come by these days. I really like these guys.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Randy was incredible to work with! Punctual, knowledgeable and professional. Highly recommend.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Amazing service! Couldn't be happier with the septic pump service!",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Gave me such security our tank is healthy and safe.",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Young Septic Service consistently receives outstanding reviews for professional, knowledgeable technicians who deliver exceptional customer service and build strong customer loyalty."
+    }
+  }
+]

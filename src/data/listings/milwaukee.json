@@ -1,0 +1,61 @@
+[
+  {
+    "slug": "guardian-well-septic-milwaukee",
+    "name": "Guardian Well & Septic",
+    "city": "Milwaukee",
+    "state": "WI",
+    "address": "Not provided",
+    "lat": 43.0386475,
+    "lng": -87.9090751,
+    "phone": "Not provided",
+    "website": "https://guardianwellandseptic.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Trusted provider for well and septic system inspections serving homeowners, business owners, and real estate agents",
+    "certifications": [],
+    "services": [
+      "well inspections",
+      "septic inspections"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-25 10:43:35",
+    "sentiment": null
+  },
+  {
+    "slug": "homestart-inspections-milwaukee",
+    "name": "HomeStart Inspections",
+    "city": "Milwaukee",
+    "state": "WI",
+    "address": "Not provided",
+    "lat": 43.0386475,
+    "lng": -87.9090751,
+    "phone": "Not provided",
+    "website": "https://www.homestart.pro",
+    "email": "ClientCare@HomeStart.Pro",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Third-party septic inspections using modern tools and protocols providing clear, objective assessments",
+    "certifications": [],
+    "services": [
+      "septic inspections"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-25 10:43:35",
+    "sentiment": null
+  }
+]

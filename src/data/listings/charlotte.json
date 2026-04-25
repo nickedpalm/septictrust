@@ -1,0 +1,147 @@
+[
+  {
+    "slug": "ach-septic-services-llc-charlotte",
+    "name": "ACH Septic Services LLC",
+    "city": "Charlotte",
+    "state": "NC",
+    "address": "",
+    "lat": 35.2272086,
+    "lng": -80.8430827,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "NCSTA member providing septic services.",
+    "certifications": [],
+    "services": [
+      "septic services"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-25 10:42:04",
+    "sentiment": null
+  },
+  {
+    "slug": "n-c-septic-inspections-charlotte",
+    "name": "N C Septic Inspections",
+    "city": "Charlotte",
+    "state": "NC",
+    "address": "",
+    "lat": 35.2272086,
+    "lng": -80.8430827,
+    "phone": "1675321208",
+    "website": "http://ncsepticinspections.com",
+    "email": "dan@ncsepticinspections.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Prompt and detailed certified septic inspection reports by a North Carolina Certified Inspector.",
+    "certifications": [],
+    "services": [
+      "certified septic inspections"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-25 10:42:04",
+    "sentiment": null
+  },
+  {
+    "slug": "realm-inspections-charlotte",
+    "name": "Realm Inspections",
+    "city": "Charlotte",
+    "state": "NC",
+    "address": "",
+    "lat": 35.2272086,
+    "lng": -80.8430827,
+    "phone": "9143428014",
+    "website": "https://www.realminspections.com",
+    "email": "hello@realminspections.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Licensed septic inspections and comprehensive property evaluations for home safety in North Carolina.",
+    "certifications": [],
+    "services": [
+      "septic system inspections",
+      "property evaluations"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-25 10:42:04",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.85,
+      "keywords": [
+        "certified",
+        "local",
+        "licensed",
+        "professional",
+        "woman-owned",
+        "guaranteed"
+      ],
+      "highlights": [
+        {
+          "text": "Realm Inspections is your \"Easy button\" for Home Inspections!",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Certified Master Inspector | Woman-Owned | Licensed, Insured, and then some",
+          "sentiment": "positive"
+        },
+        {
+          "text": "More than just a home inspection, GUARANTEED.",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Realm Inspections presents as a highly credentialed, locally-rooted, woman-owned home inspection service emphasizing certifications, guarantees, and community trust, though this analysis is based on marketing content rather than verified customer reviews."
+    }
+  },
+  {
+    "slug": "viking-environmental-and-septic-services-charlotte",
+    "name": "Viking Environmental and Septic Services",
+    "city": "Charlotte",
+    "state": "NC",
+    "address": "",
+    "lat": 35.2272086,
+    "lng": -80.8430827,
+    "phone": "828-782-0003",
+    "website": "https://vikingavl.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Certified septic system inspections throughout Western North Carolina, including Asheville, Hendersonville, Buncombe County, and Haywood County.",
+    "certifications": [],
+    "services": [
+      "certified septic inspections",
+      "maintenance",
+      "troubleshooting"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-25 10:42:04",
+    "sentiment": null
+  }
+]
